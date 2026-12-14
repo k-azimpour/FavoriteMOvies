@@ -13,4 +13,6 @@ interface MovieDao{
     suspend fun DeletMovie(movie: Movie)
     @Query("SELECT * FROM favorite_movies")
     fun getAllMovie(): Flow<List<Movie>>
+    @Query("SELECT * FROM favorite_movies")
+    suspend fun getFavoritesList(): List<Movie>
 }
